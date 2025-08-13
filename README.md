@@ -32,7 +32,7 @@ Repo: `lab-automation-monitoring/` — [View repo](<link-to-repo>) · Demo: <dem
 ## How to read this portfolio
 1. Open any project folder and read the top `README.md`.  
 2. Try the **Quickstart** commands (each project README contains 3-step quickstart).  
-3. Watch the 30–60s demo video (links in each project README) — recruiters often watch the demo first.
+3. Watch the 30–60s demo video (links in each project README)
 
 ---
 
